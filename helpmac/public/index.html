@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>helpMac — помощник производительности</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="logo">hm</div>
+          <div>
+            <h1>help<span>Mac</span></h1>
+            <p id="subtitle">Проверка системы…</p>
+          </div>
+        </div>
+        <div class="controls">
+          <span id="statusDot" class="dot"></span>
+          <span id="statusText">подключение…</span>
+          <label class="switch">
+            <input type="checkbox" id="autoToggle" checked />
+            <span>Авторежим</span>
+          </label>
+          <button id="refreshBtn" class="btn">Обновить</button>
+        </div>
+      </header>
+
+      <section class="cards">
+        <article class="card">
+          <header><h2>Память</h2><span id="memBadge" class="badge">—</span></header>
+          <div class="big" id="memUsed">—</div>
+          <div class="sub" id="memSub">из …</div>
+          <canvas id="memChart" height="64"></canvas>
+          <div class="meters">
+            <div><span>Swap</span><strong id="swapVal">—</strong></div>
+            <div><span>Wired</span><strong id="wiredVal">—</strong></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <header><h2>Нагрузка CPU</h2><span id="cpuBadge" class="badge">—</span></header>
+          <div class="big" id="loadVal">—</div>
+          <div class="sub" id="loadSub">load average · ядер: —</div>
+          <canvas id="cpuChart" height="64"></canvas>
+          <div class="meters">
+            <div><span>1 мин</span><strong id="l1">—</strong></div>
+            <div><span>5 мин</span><strong id="l5">—</strong></div>
+            <div><span>15 мин</span><strong id="l15">—</strong></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <header><h2>Диск</h2><span id="diskBadge" class="badge">—</span></header>
+          <div class="big" id="diskFree">—</div>
+          <div class="sub" id="diskSub">свободно</div>
+          <div class="bar"><div id="diskBar" class="bar-fill"></div></div>
+          <div class="meters">
+            <div><span>Занято</span><strong id="diskUsed">—</strong></div>
+            <div><span>Всего</span><strong id="diskTotal">—</strong></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <header><h2>Батарея</h2><span id="battBadge" class="badge">—</span></header>
+          <div class="big" id="battVal">—</div>
+          <div class="sub" id="battSub">—</div>
+          <div class="bar"><div id="battBar" class="bar-fill"></div></div>
+          <div class="meters">
+            <div><span>Циклы</span><strong id="battCycles">—</strong></div>
+            <div><span>Состояние</span><strong id="battCondition">—</strong></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="panels">
+        <article class="panel">
+          <header><h2>Рекомендации</h2><span class="hint">обновляются автоматически</span></header>
+          <ul id="recList" class="rec-list"></ul>
+        </article>
+
+        <article class="panel">
+          <header><h2>Топ процессов</h2><span class="hint">по загрузке CPU</span></header>
+          <table>
+            <thead>
+              <tr><th>Процесс</th><th>PID</th><th>CPU</th><th>RAM</th><th></th></tr>
+            </thead>
+            <tbody id="procBody"></tbody>
+          </table>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <span id="sysInfo">macOS</span>
+        <span>uptime: <strong id="uptime">—</strong></span>
+        <span>термо-лимит: <strong id="thermal">—</strong></span>
+        <span>helpmac v0.1</span>
+      </footer>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

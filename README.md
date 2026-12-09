@@ -14,7 +14,8 @@
 
 | Проект | Описание | Стек |
 | --- | --- | --- |
-| 🎮 Steps of Survival | 2D-игра | Godot · GDScript |
+| 🎮 [New Horizon](./new-horizon) | Игра | Godot · GDScript |
+| 🛠 [helpMac](./helpmac) | Приложение-помощник для macOS | Swift · Node.js |
 | 🌐 Solarion Site | Сайт компании | Astro |
 
 > Список пополняется — проекты выкладываются по мере готовности.

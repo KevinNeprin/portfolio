@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Запустить helpmac",
+      "program": "${workspaceFolder}/server.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:helpmac}/mac",
+      "name": "Debug HelpMac (mac)",
+      "target": "HelpMac",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug HelpMac (mac)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:helpmac}/mac",
+      "name": "Release HelpMac (mac)",
+      "target": "HelpMac",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release HelpMac (mac)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "helpmac",
+  "version": "0.1.0",
+  "description": "Помощник производительности macOS: мониторинг памяти, диска, батареи и процессов",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
