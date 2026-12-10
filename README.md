@@ -14,7 +14,7 @@
 
 | Проект | Описание | Стек |
 | --- | --- | --- |
-| 🎮 [New Horizon](./new-horizon) | Игра | Godot · GDScript |
+| 🎮 New Horizon 🔒 | Игра (в приватном репозитории `lock_projects`) | Godot · GDScript |
 | 🛠 [helpMac](./helpmac) | Приложение-помощник для macOS | Swift · Node.js |
 | 🌐 Solarion Site | Сайт компании | Astro |
 
